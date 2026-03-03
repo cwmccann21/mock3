@@ -1,0 +1,1123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Di Lusso Salon & Spa | Luxury Organic Salon — Cheektowaga, NY</title>
+  <meta name="description" content="Buffalo's premier organic luxury salon & spa. Expert hair color, extensions, facials & massage in Cheektowaga, NY. 4.6★ Google Rating." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Inter:wght@300;400;500&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ══ NOISE OVERLAY ══════════════════════════════════ -->
+<div class="noise-overlay" aria-hidden="true"></div>
+
+<!-- ══ CUSTOM CURSOR ═════════════════════════════════ -->
+<div class="cur-dot"  id="curDot"  aria-hidden="true"></div>
+<div class="cur-ring" id="curRing" aria-hidden="true"></div>
+
+<!-- ══ PAGE LOADER ═══════════════════════════════════ -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-inner">
+    <p class="loader-eyebrow">Est. 2012 — Cheektowaga, NY</p>
+    <h1 class="loader-title">Di Lusso</h1>
+    <div class="loader-bar-track"><div class="loader-bar-fill" id="loaderFill"></div></div>
+    <p class="loader-sub">Salon &amp; Spa</p>
+  </div>
+</div>
+
+<!-- ══ PAGE TRANSITION CURTAIN ═══════════════════════ -->
+<div class="curtain" id="curtain" aria-hidden="true">
+  <div class="curtain-text">Di Lusso</div>
+</div>
+
+<!-- ══ NAVIGATION ════════════════════════════════════ -->
+<nav class="nav" id="nav">
+  <div class="nav-left">
+    <button class="nav-logo" onclick="goTo('home')" aria-label="Di Lusso Home">
+      <span class="nl-di">Di</span><span class="nl-lusso"> Lusso</span>
+    </button>
+  </div>
+  <ul class="nav-center">
+    <li><button class="nav-link" onclick="goTo('home')">Home</button></li>
+    <li><button class="nav-link" onclick="goTo('services')">Services</button></li>
+    <li><button class="nav-link" onclick="goTo('about')">About</button></li>
+    <li><button class="nav-link" onclick="goTo('gallery')">Gallery</button></li>
+    <li><button class="nav-link" onclick="goTo('reviews')">Reviews</button></li>
+    <li><button class="nav-link" onclick="goTo('contact')">Contact</button></li>
+  </ul>
+  <div class="nav-right">
+    <a href="tel:7165660007" class="nav-tel">(716) 566-0007</a>
+    <a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="nav-cta magnetic" data-magnetic>
+      <span>Book Now</span>
+    </a>
+  </div>
+  <button class="nav-burger" id="burger" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+</nav>
+
+<!-- ══ MOBILE MENU ════════════════════════════════════ -->
+<div class="mob-menu" id="mobMenu" role="dialog" aria-modal="true" aria-label="Navigation">
+  <div class="mob-menu-inner">
+    <div class="mob-links">
+      <button class="mob-link" onclick="goTo('home');closeMob()"><span>01</span>Home</button>
+      <button class="mob-link" onclick="goTo('services');closeMob()"><span>02</span>Services</button>
+      <button class="mob-link" onclick="goTo('about');closeMob()"><span>03</span>About</button>
+      <button class="mob-link" onclick="goTo('gallery');closeMob()"><span>04</span>Gallery</button>
+      <button class="mob-link" onclick="goTo('reviews');closeMob()"><span>05</span>Reviews</button>
+      <button class="mob-link" onclick="goTo('contact');closeMob()"><span>06</span>Contact</button>
+    </div>
+    <div class="mob-footer">
+      <a href="tel:7165660007">(716) 566-0007</a>
+      <a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="btn-gold-mob">Book Now</a>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════ -->
+<!--  PAGE: HOME                                       -->
+<!-- ══════════════════════════════════════════════════ -->
+<main id="page-home" class="page active">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg-gradient" aria-hidden="true">
+      <div class="hbg-orb hbg-orb-1"></div>
+      <div class="hbg-orb hbg-orb-2"></div>
+      <div class="hbg-orb hbg-orb-3"></div>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal-word">Buffalo's Premier Organic Luxury Salon &amp; Spa</p>
+      <h1 class="hero-h1">
+        <span class="h1-line" data-line="1"><span class="h1-inner">You Deserve</span></span>
+        <span class="h1-line" data-line="2"><span class="h1-inner italic">to Feel</span></span>
+        <span class="h1-line" data-line="3"><span class="h1-inner">This Beautiful.</span></span>
+      </h1>
+      <p class="hero-body reveal-word">
+        Di Lusso is where intention meets artistry. Rooted in clean beauty<br>
+        and elevated by over two decades of expertise.
+      </p>
+      <div class="hero-actions">
+        <a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="btn-primary magnetic" data-magnetic>
+          <span class="btn-label">Book Your Appointment</span>
+          <span class="btn-arrow">→</span>
+        </a>
+        <button class="btn-ghost-line" onclick="goTo('services')">
+          <span>Explore Services</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M8 3l5 5-5 5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div class="hero-trust">
+        <span><em>4.6</em> Google Rating</span>
+        <span class="ht-dot">·</span>
+        <span><em>165+</em> Reviews</span>
+        <span class="ht-dot">·</span>
+        <span>Est. <em>2012</em></span>
+        <span class="ht-dot">·</span>
+        <span><em>NY's Only</em> Chemo Girl Salon</span>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <div class="scroll-circle">
+        <svg viewBox="0 0 100 100" class="scroll-ring-svg">
+          <circle cx="50" cy="50" r="44" fill="none" stroke="rgba(201,169,110,0.3)" stroke-width="1"/>
+          <text class="scroll-ring-text">
+            <textPath href="#scrollPath">SCROLL DOWN · SCROLL DOWN · SCROLL DOWN · </textPath>
+          </text>
+          <defs>
+            <path id="scrollPath" d="M50,6 a44,44 0 1,1 -0.01,0"/>
+          </defs>
+        </svg>
+        <div class="scroll-dot"></div>
+      </div>
+    </div>
+
+    <div class="hero-side-text" aria-hidden="true">ORGANIC · LUXURY · INTEGRITY</div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <div class="marquee-inner">
+        <span>Hair Color</span><span class="mq-sep">✦</span>
+        <span>Extensions</span><span class="mq-sep">✦</span>
+        <span>Balayage</span><span class="mq-sep">✦</span>
+        <span>Facials</span><span class="mq-sep">✦</span>
+        <span>Massage</span><span class="mq-sep">✦</span>
+        <span>Bridal</span><span class="mq-sep">✦</span>
+        <span>Lash Extensions</span><span class="mq-sep">✦</span>
+        <span>Nails</span><span class="mq-sep">✦</span>
+        <span>Waxing</span><span class="mq-sep">✦</span>
+        <span>Keratin</span><span class="mq-sep">✦</span>
+        <span>Chemo Girl Extensions</span><span class="mq-sep">✦</span>
+        <span>Hot Stone Massage</span><span class="mq-sep">✦</span>
+        <!-- duplicate -->
+        <span>Hair Color</span><span class="mq-sep">✦</span>
+        <span>Extensions</span><span class="mq-sep">✦</span>
+        <span>Balayage</span><span class="mq-sep">✦</span>
+        <span>Facials</span><span class="mq-sep">✦</span>
+        <span>Massage</span><span class="mq-sep">✦</span>
+        <span>Bridal</span><span class="mq-sep">✦</span>
+        <span>Lash Extensions</span><span class="mq-sep">✦</span>
+        <span>Nails</span><span class="mq-sep">✦</span>
+        <span>Waxing</span><span class="mq-sep">✦</span>
+        <span>Keratin</span><span class="mq-sep">✦</span>
+        <span>Chemo Girl Extensions</span><span class="mq-sep">✦</span>
+        <span>Hot Stone Massage</span><span class="mq-sep">✦</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- INTRO / PHILOSOPHY -->
+  <section class="intro-section">
+    <div class="intro-grid">
+      <div class="intro-number" data-sr>
+        <span class="bg-text" aria-hidden="true">13</span>
+        <div class="intro-num-content">
+          <div class="intro-num-val"><span class="count" data-target="13">0</span>+</div>
+          <div class="intro-num-label">Years of<br>Excellence</div>
+        </div>
+      </div>
+      <div class="intro-body" data-sr>
+        <div class="eyebrow-label">/ Our Philosophy</div>
+        <h2 class="section-h2">
+          <span class="sh2-line"><em>Luxury</em> and</span>
+          <span class="sh2-line">integrity</span>
+          <span class="sh2-line">can coexist.</span>
+        </h2>
+        <p>We built Di Lusso on a belief that feels radical in this industry — that you shouldn't have to choose between beautiful results and products that are safe for your body. Every stylist a specialist. Every product certified organic. Every appointment treated as the ritual it deserves to be.</p>
+        <button class="link-arrow" onclick="goTo('about')">
+          Our Story <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <div class="intro-badges" data-sr>
+        <div class="intro-badge">
+          <div class="ib-icon">🌿</div>
+          <div class="ib-text">100% Organic Products</div>
+        </div>
+        <div class="intro-badge">
+          <div class="ib-icon">★</div>
+          <div class="ib-text">NY's Only Chemo Girl Certified</div>
+        </div>
+        <div class="intro-badge">
+          <div class="ib-icon">4.6</div>
+          <div class="ib-text">Google Rating</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES BENTO -->
+  <section class="bento-section">
+    <div class="bento-header" data-sr>
+      <div class="eyebrow-label">/ Signature Services</div>
+      <h2 class="section-h2"><span class="sh2-line">Every Visit.</span><span class="sh2-line"><em>Elevated.</em></span></h2>
+    </div>
+    <div class="bento-grid">
+      <!-- Large feature card -->
+      <div class="bento-card bento-large" data-sr data-tilt>
+        <div class="bc-bg bc-bg-1" aria-hidden="true"></div>
+        <div class="bc-content">
+          <div class="bc-num">01</div>
+          <h3>Hair Color<br>&amp; Highlights</h3>
+          <p>Organic Color Systems · Surface by Goldwell. Luminous, long-lasting results without compromise.</p>
+          <div class="bc-price">From <strong>$65</strong></div>
+          <a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="bc-btn magnetic" data-magnetic>Book Color</a>
+        </div>
+        <div class="bc-tag">Most Popular</div>
+      </div>
+      <!-- Medium card -->
+      <div class="bento-card bento-med" data-sr data-tilt>
+        <div class="bc-bg bc-bg-2" aria-hidden="true"></div>
+        <div class="bc-content">
+          <div class="bc-num">02</div>
+          <h3>Luxury<br>Extensions</h3>
+          <p>Hand-tied wefts, keratin bonds, and NY's exclusive Chemo Girl method.</p>
+          <div class="bc-price">Consultation</div>
+          <a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="bc-btn magnetic" data-magnetic>Explore</a>
+        </div>
+        <div class="bc-tag bc-tag-gold">NY Exclusive</div>
+      </div>
+      <!-- Small cards -->
+      <div class="bento-card bento-sm" data-sr data-tilt>
+        <div class="bc-bg bc-bg-3" aria-hidden="true"></div>
+        <div class="bc-content">
+          <div class="bc-num">03</div>
+          <h3>Spa &amp;<br>Massage</h3>
+          <div class="bc-price">From <strong>$45</strong></div>
+          <a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="bc-btn">Book</a>
+        </div>
+      </div>
+      <div class="bento-card bento-sm" data-sr data-tilt>
+        <div class="bc-bg bc-bg-4" aria-hidden="true"></div>
+        <div class="bc-content">
+          <div class="bc-num">04</div>
+          <h3>Eminence<br>Facials</h3>
+          <div class="bc-price">From <strong>$55</strong></div>
+          <a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="bc-btn">Book</a>
+        </div>
+      </div>
+      <div class="bento-card bento-sm" data-sr data-tilt>
+        <div class="bc-bg bc-bg-5" aria-hidden="true"></div>
+        <div class="bc-content">
+          <div class="bc-num">05</div>
+          <h3>Bridal &amp;<br>Events</h3>
+          <div class="bc-price">From <strong>$65</strong></div>
+          <a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="bc-btn">Book</a>
+        </div>
+      </div>
+      <div class="bento-card bento-sm" data-sr data-tilt>
+        <div class="bc-bg bc-bg-6" aria-hidden="true"></div>
+        <div class="bc-content">
+          <div class="bc-num">06</div>
+          <h3>Lashes &amp;<br>Makeup</h3>
+          <div class="bc-price">From <strong>$15</strong></div>
+          <a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="bc-btn">Book</a>
+        </div>
+      </div>
+    </div>
+    <div class="bento-cta" data-sr>
+      <button class="btn-primary magnetic" onclick="goTo('services')" data-magnetic>
+        <span class="btn-label">View All Services &amp; Pricing</span>
+        <span class="btn-arrow">→</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- QUOTE SECTION -->
+  <section class="quote-section">
+    <div class="qs-bg" aria-hidden="true"></div>
+    <div class="qs-inner" data-sr>
+      <div class="eyebrow-label center">/ Our Standard</div>
+      <blockquote class="big-quote">
+        <span class="bq-line" data-line>"You will always</span>
+        <span class="bq-line" data-line>leave <em>Di Lusso</em></span>
+        <span class="bq-line" data-line>feeling more</span>
+        <span class="bq-line" data-line>like yourself."</span>
+      </blockquote>
+      <div class="brands-row">
+        <span>Organic Color Systems</span>
+        <span class="br-sep">·</span>
+        <span>Surface by Goldwell</span>
+        <span class="br-sep">·</span>
+        <span>Eminence Skin Care</span>
+        <span class="br-sep">·</span>
+        <span>Jane Iredale</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats-section">
+    <div class="stats-grid">
+      <div class="stat-item" data-sr>
+        <div class="si-val"><span class="count" data-target="4">0</span><span class="si-dec">.6</span><span class="si-star">★</span></div>
+        <div class="si-label">Google Rating</div>
+      </div>
+      <div class="stat-item" data-sr>
+        <div class="si-val"><span class="count" data-target="165">0</span><span class="si-plus">+</span></div>
+        <div class="si-label">Verified Reviews</div>
+      </div>
+      <div class="stat-item" data-sr>
+        <div class="si-val"><span class="count" data-target="13">0</span><span class="si-plus">+</span></div>
+        <div class="si-label">Years Serving WNY</div>
+      </div>
+      <div class="stat-item" data-sr>
+        <div class="si-val"><span class="si-text">#1</span></div>
+        <div class="si-label">Chemo Girl Certified in NY</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS STRIP -->
+  <section class="testi-section">
+    <div class="testi-header" data-sr>
+      <div class="eyebrow-label">/ Client Love</div>
+      <h2 class="section-h2"><span class="sh2-line">What they say</span><span class="sh2-line">about <em>us.</em></span></h2>
+    </div>
+    <div class="testi-track-wrap">
+      <div class="testi-track" id="testiTrack">
+        <div class="testi-card" data-tilt>
+          <div class="tc-stars">★★★★★</div>
+          <p class="tc-text">"Maria is an absolute artist. My color has never looked this dimensional or felt this healthy. I've been coming to Di Lusso for three years and I will never go anywhere else."</p>
+          <div class="tc-meta">Google Review <span>· Hair Color</span></div>
+        </div>
+        <div class="testi-card" data-tilt>
+          <div class="tc-stars">★★★★★</div>
+          <p class="tc-text">"Madison gave me the most luxurious facial experience I've ever had. The Eminence products are incredible. My skin glowed for a solid week. Already booked my next appointment."</p>
+          <div class="tc-meta">Google Review <span>· European Facial</span></div>
+        </div>
+        <div class="testi-card" data-tilt>
+          <div class="tc-stars">★★★★★</div>
+          <p class="tc-text">"Jennifer did my bridal hair and I genuinely cried when I saw the result. She took my inspiration photos and made something even more beautiful than I had imagined. Perfect day."</p>
+          <div class="tc-meta">Google Review <span>· Bridal Styling</span></div>
+        </div>
+        <div class="testi-card" data-tilt>
+          <div class="tc-stars">★★★★★</div>
+          <p class="tc-text">"Brandon is a genius. I've been struggling to find a stylist who truly understands short hair for years. He listened, explained every decision, and gave me the most precise cut of my life."</p>
+          <div class="tc-meta">Google Review <span>· Precision Cut</span></div>
+        </div>
+        <div class="testi-card" data-tilt>
+          <div class="tc-stars">★★★★★</div>
+          <p class="tc-text">"The organic products are a game-changer. My hair actually feels stronger and more vibrant after every visit — not stripped and damaged like other salons. Di Lusso is worth every penny."</p>
+          <div class="tc-meta">Google Review <span>· Full Color</span></div>
+        </div>
+        <div class="testi-card" data-tilt>
+          <div class="tc-stars">★★★★★</div>
+          <p class="tc-text">"I never write reviews but I had to for Di Lusso. The warmth of this team, the quality of the work, the organic products — this isn't just a salon. It's a ritual I look forward to all month."</p>
+          <div class="tc-meta">Google Review <span>· Regular Client</span></div>
+        </div>
+      </div>
+      <div class="testi-nav">
+        <button class="tn-btn" id="testiPrev" aria-label="Previous">←</button>
+        <div class="tn-dots" id="testiDots"></div>
+        <button class="tn-btn" id="testiNext" aria-label="Next">→</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- HORIZONTAL GALLERY STRIP -->
+  <section class="gallery-strip-section">
+    <div class="gs-header" data-sr>
+      <div class="eyebrow-label">/ Our Work</div>
+      <div class="gs-head-row">
+        <h2 class="section-h2"><span class="sh2-line">The work</span><span class="sh2-line"><em>speaks.</em></span></h2>
+        <button class="link-arrow" onclick="goTo('gallery')">View Full Gallery <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 10h12M11 5l5 5-5 5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg></button>
+      </div>
+    </div>
+    <div class="gs-track-wrap">
+      <div class="gs-track" id="gsTrack">
+        <div class="gs-item gs-tall"><div class="gs-ph"><div class="gs-label"><span>Full Balayage</span><em>Maria</em></div></div></div>
+        <div class="gs-item gs-short"><div class="gs-ph"><div class="gs-label"><span>Precision Cut</span><em>Brandon</em></div></div></div>
+        <div class="gs-item gs-tall"><div class="gs-ph"><div class="gs-label"><span>Bridal Up-Do</span><em>Jennifer</em></div></div></div>
+        <div class="gs-item gs-short"><div class="gs-ph"><div class="gs-label"><span>Full Highlights</span><em>Maria</em></div></div></div>
+        <div class="gs-item gs-tall"><div class="gs-ph"><div class="gs-label"><span>Hand-Tied Extensions</span><em>Maria</em></div></div></div>
+        <div class="gs-item gs-short"><div class="gs-ph"><div class="gs-label"><span>Lash Set</span><em>Di Lusso</em></div></div></div>
+        <div class="gs-item gs-tall"><div class="gs-ph"><div class="gs-label"><span>Bridal Waves</span><em>Jennifer</em></div></div></div>
+        <div class="gs-item gs-short"><div class="gs-ph"><div class="gs-label"><span>Arctic Berry Peel</span><em>Madison</em></div></div></div>
+      </div>
+    </div>
+    <div class="gs-drag-hint" data-sr>← Drag to explore →</div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="home-cta-section">
+    <div class="hcs-bg" aria-hidden="true">
+      <div class="hbg-orb hbg-orb-1" style="opacity:.5"></div>
+    </div>
+    <div class="hcs-content">
+      <div class="hcs-eyebrow" data-sr>Your Best Look Is One Appointment Away.</div>
+      <h2 class="hcs-title" data-sr>
+        <span class="hct-line"><span class="hct-inner">Stop Putting</span></span>
+        <span class="hct-line"><span class="hct-inner italic">Yourself</span></span>
+        <span class="hct-line"><span class="hct-inner">Last.</span></span>
+      </h2>
+      <div class="hcs-actions" data-sr>
+        <a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="btn-primary btn-xl magnetic" data-magnetic>
+          <span class="btn-label">Book Your Appointment</span>
+          <span class="btn-arrow">→</span>
+        </a>
+        <a href="tel:7165660007" class="hcs-tel">(716) 566-0007</a>
+      </div>
+      <div class="hcs-trust" data-sr>
+        <span>📍 Cheektowaga, NY</span>
+        <span>·</span>
+        <span>★ 4.6 Google</span>
+        <span>·</span>
+        <span>Open Tue–Sat</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ══════════════════════════════════════════════════ -->
+<!--  PAGE: SERVICES                                   -->
+<!-- ══════════════════════════════════════════════════ -->
+<main id="page-services" class="page">
+  <section class="inner-hero">
+    <div class="ih-bg" aria-hidden="true"></div>
+    <div class="ih-content">
+      <div class="eyebrow-label center" data-sr>/ Services &amp; Pricing</div>
+      <h1 class="inner-h1" data-sr>
+        <span class="ih1-line"><span class="ih1-inner">Every Detail.</span></span>
+        <span class="ih1-line"><span class="ih1-inner"><em>Mastered.</em></span></span>
+      </h1>
+      <p class="inner-sub" data-sr>Organic. Intentional. Transformative.</p>
+      <a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="btn-primary magnetic" data-magnetic data-sr>
+        <span class="btn-label">Book Any Service</span><span class="btn-arrow">→</span>
+      </a>
+    </div>
+    <div class="ih-scroll-hint" data-sr>scroll for services ↓</div>
+  </section>
+
+  <!-- STICKY TABS -->
+  <div class="svc-tabs-sticky" id="svcTabsSticky">
+    <div class="svc-tabs-inner">
+      <button class="stab active" data-tab="hair"        onclick="switchTab(this,'hair')">Hair</button>
+      <button class="stab" data-tab="color"       onclick="switchTab(this,'color')">Color</button>
+      <button class="stab" data-tab="extensions"  onclick="switchTab(this,'extensions')">Extensions</button>
+      <button class="stab" data-tab="spa"         onclick="switchTab(this,'spa')">Spa</button>
+      <button class="stab" data-tab="facials"     onclick="switchTab(this,'facials')">Facials</button>
+      <button class="stab" data-tab="lashes"      onclick="switchTab(this,'lashes')">Lashes</button>
+      <button class="stab" data-tab="nails"       onclick="switchTab(this,'nails')">Nails</button>
+      <button class="stab" data-tab="waxing"      onclick="switchTab(this,'waxing')">Waxing</button>
+      <button class="stab" data-tab="bridal"      onclick="switchTab(this,'bridal')">Bridal</button>
+    </div>
+  </div>
+
+  <div class="svc-content-wrap">
+
+    <!-- HAIR -->
+    <div class="svc-panel active" id="panel-hair">
+      <div class="svc-panel-header">
+        <div class="sph-num">01</div>
+        <div class="sph-text">
+          <h2>Hair Services</h2>
+          <p>Precision cuts, custom styling, and healthy-hair treatments by master stylists with 20+ years of combined expertise.</p>
+        </div>
+      </div>
+      <div class="svc-items">
+        <div class="svc-item"><span class="si-name">Women's Haircut</span><span class="si-desc">Consultation, shampoo, cut &amp; style</span><span class="si-price">$45</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Men's Haircut</span><span class="si-desc">Clean, sharp, precise</span><span class="si-price">$30</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Kids' Cut</span><span class="si-desc">Gentle, fun, results parents love</span><span class="si-price">$25</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Bang Trim</span><span class="si-desc">Quick, clean, back in balance</span><span class="si-price">$8</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Shampoo &amp; Style</span><span class="si-desc">Luxurious wash, blowout &amp; style</span><span class="si-price">$32</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Scalp Treatment</span><span class="si-desc">Targeted care for health &amp; growth</span><span class="si-price">$25</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Conditioning Treatment</span><span class="si-desc">Restore moisture, shine &amp; softness</span><span class="si-price">$20</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Heat Styling</span><span class="si-desc">Smooth, bouncy, or beachy finish</span><span class="si-price">$10</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+      </div>
+    </div>
+
+    <!-- COLOR -->
+    <div class="svc-panel" id="panel-color">
+      <div class="svc-panel-header">
+        <div class="sph-num">02</div>
+        <div class="sph-text">
+          <h2>Color &amp; Highlights</h2>
+          <p>Organic Color Systems + Surface by Goldwell — rich, dimensional results with zero compromise on ingredient integrity.</p>
+        </div>
+      </div>
+      <div class="svc-items">
+        <div class="svc-item"><span class="si-name">Root Retouch</span><span class="si-desc">Seamless, natural, luminous</span><span class="si-price">$50</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Full Color</span><span class="si-desc">All-over vibrant, saturated result</span><span class="si-price">From $65</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Partial Highlights</span><span class="si-desc">Face-framing brightness &amp; dimension</span><span class="si-price">From $75</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Full Highlights</span><span class="si-desc">Complete transformation, hand-painted</span><span class="si-price">From $95</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Toner</span><span class="si-desc">Neutralize brassiness, add luminosity</span><span class="si-price">$35</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Corrective Color</span><span class="si-desc">Complex correction, consultation required</span><span class="si-price">Consult</span><a href="tel:7165660007" class="si-btn">Call</a></div>
+        <div class="svc-item"><span class="si-name">Perms</span><span class="si-desc">Long-lasting curl &amp; texture</span><span class="si-price">From $90</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item featured-item"><span class="si-name">Keragreen Treatment ✦</span><span class="si-desc">100% natural Brazilian keratin, frizz-free 5 months, no formaldehyde</span><span class="si-price">$250</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+      </div>
+    </div>
+
+    <!-- EXTENSIONS -->
+    <div class="svc-panel" id="panel-extensions">
+      <div class="svc-panel-header">
+        <div class="sph-num">03</div>
+        <div class="sph-text">
+          <h2>Hair Extensions</h2>
+          <p>Seamless. Undetectable. Life-changing. Multiple methods, every installation custom-blended and tailored to you.</p>
+        </div>
+      </div>
+      <!-- Chemo Girl Feature -->
+      <div class="chemo-feature">
+        <div class="cf-badge">★ NEW YORK STATE'S ONLY CERTIFIED PROVIDER ★</div>
+        <h3 class="cf-title">The Chemo Girl Extension Method</h3>
+        <p class="cf-body">A precision micro-bond technique developed for hair in early regrowth — for clients recovering from chemotherapy, alopecia, or significant hair loss. <strong>This isn't just a service. For many of our clients, it's the moment they reclaim themselves.</strong></p>
+        <a href="tel:7165660007" class="btn-primary magnetic" data-magnetic><span class="btn-label">Call to Book a Private Consultation</span><span class="btn-arrow">→</span></a>
+      </div>
+      <div class="ext-cards">
+        <div class="ext-card" data-tilt>
+          <div class="ec-tag">Most Natural</div>
+          <h4>Hand-Tied Wefts</h4>
+          <p>Lie flat against the scalp for the most seamless, undetectable result. Maximum movement, minimum bulk.</p>
+          <div class="ec-detail">Maintenance: 6–8 weeks</div>
+          <div class="ec-price">Consultation Required</div>
+          <a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="ec-btn">Book Consult</a>
+        </div>
+        <div class="ext-card" data-tilt>
+          <div class="ec-tag">Volume Forward</div>
+          <h4>Machine-Tied Wefts</h4>
+          <p>Incredible density and length with a strong structure that holds beautifully. Perfect for dramatic results.</p>
+          <div class="ec-detail">Maintenance: 6–8 weeks</div>
+          <div class="ec-price">Consultation Required</div>
+          <a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="ec-btn">Book Consult</a>
+        </div>
+        <div class="ext-card" data-tilt>
+          <div class="ec-tag">Precision Fused</div>
+          <h4>Keratin Extensions</h4>
+          <p>Individually applied bonds — unmatched customization that moves, feels, and looks like your own hair.</p>
+          <div class="ec-detail">Longevity: 3–6 months</div>
+          <div class="ec-price">Consultation Required</div>
+          <a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="ec-btn">Book Consult</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- SPA -->
+    <div class="svc-panel" id="panel-spa">
+      <div class="svc-panel-header">
+        <div class="sph-num">04</div>
+        <div class="sph-text">
+          <h2>Spa &amp; Massage</h2>
+          <p>Stillness is a luxury, too. Every session intentional, therapeutic, and deeply restorative.</p>
+        </div>
+      </div>
+      <div class="svc-items">
+        <div class="svc-item"><span class="si-name">Swedish Massage</span><span class="si-desc">60 min — The perfect reset</span><span class="si-price">$75</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Swedish Massage</span><span class="si-desc">90 min — Extended relaxation</span><span class="si-price">$95</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Deep Tissue Massage</span><span class="si-desc">60 min — Release chronic tension</span><span class="si-price">$85</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item featured-item"><span class="si-name">Hot Stone Massage ✦</span><span class="si-desc">90 min — Volcanic basalt, deep therapeutic heat</span><span class="si-price">$105</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Maternity Massage</span><span class="si-desc">60 min — Safe, gentle pregnancy relief</span><span class="si-price">$75</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Neck &amp; Back Massage</span><span class="si-desc">30 min — Targeted tension release</span><span class="si-price">$45</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Foot Soak &amp; Massage</span><span class="si-desc">45 min — Grounding, restorative</span><span class="si-price">$45</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+      </div>
+    </div>
+
+    <!-- FACIALS -->
+    <div class="svc-panel" id="panel-facials">
+      <div class="svc-panel-header">
+        <div class="sph-num">05</div>
+        <div class="sph-text">
+          <h2>Facials &amp; Skincare</h2>
+          <p>Powered by Eminence Organic Skin Care — the world's most awarded natural skincare line. Results, no compromise.</p>
+        </div>
+      </div>
+      <div class="svc-items">
+        <div class="svc-item featured-item"><span class="si-name">European Facial ✦</span><span class="si-desc">90 min — Deep cleanse, extractions, mask, facial massage</span><span class="si-price">$95</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Detoxifying Facial</span><span class="si-desc">60 min — Draw out impurities, reset your complexion</span><span class="si-price">$90</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Bright Skin Facial</span><span class="si-desc">60 min — Targeted brightening, luminosity</span><span class="si-price">$75</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Firm Skin Facial</span><span class="si-desc">60 min — Lift, tighten, anti-aging</span><span class="si-price">$75</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Clear Skin Facial</span><span class="si-desc">60 min — Calming, clarifying, acne-focused</span><span class="si-price">$80</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Express Facial</span><span class="si-desc">30 min — Maximum glow, minimum time</span><span class="si-price">$55</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Gentlemen's Facial</span><span class="si-desc">45 min — Men's skin-focused treatment</span><span class="si-price">$55</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Arctic Berry Enzyme Peel</span><span class="si-desc">Professional resurfacing, refined pores</span><span class="si-price">$75</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Enzyme Peel Package</span><span class="si-desc">Series treatment for transformative results</span><span class="si-price">$300</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Eminence Add-On</span><span class="si-desc">Targeted treatment add-on to any facial</span><span class="si-price">+$20</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Add</a></div>
+      </div>
+    </div>
+
+    <!-- LASHES -->
+    <div class="svc-panel" id="panel-lashes">
+      <div class="svc-panel-header">
+        <div class="sph-num">06</div>
+        <div class="sph-text">
+          <h2>Lashes &amp; Makeup</h2>
+          <p>Your eyes. Your statement. Jane Iredale clean makeup artistry. Lash extensions from subtle to dramatic.</p>
+        </div>
+      </div>
+      <div class="two-col-svc">
+        <div>
+          <div class="col-label">Lash Services</div>
+          <div class="svc-items">
+            <div class="svc-item compact"><span class="si-name">Full Lash Extensions</span><span class="si-price">$130</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+            <div class="svc-item compact"><span class="si-name">Mini Set</span><span class="si-price">$80</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+            <div class="svc-item compact"><span class="si-name">Lash Fill</span><span class="si-price">$60</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+            <div class="svc-item compact"><span class="si-name">Strip Lashes</span><span class="si-price">$15</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+            <div class="svc-item compact"><span class="si-name">Lash Tinting</span><span class="si-price">$20</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+            <div class="svc-item compact"><span class="si-name">Brow Tinting</span><span class="si-price">$15</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+            <div class="svc-item compact"><span class="si-name">Lash &amp; Brow Tint</span><span class="si-price">$30</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+          </div>
+        </div>
+        <div>
+          <div class="col-label">Makeup Services</div>
+          <div class="svc-items">
+            <div class="svc-item compact"><span class="si-name">Makeup Application</span><span class="si-price">$45</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+            <div class="svc-item compact"><span class="si-name">Bridal Makeup</span><span class="si-price">$60</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+            <div class="svc-item compact"><span class="si-name">Airbrush Makeup</span><span class="si-price">$70</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+            <div class="svc-item compact"><span class="si-name">Fashion Lashes</span><span class="si-price">$15–$30</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- NAILS -->
+    <div class="svc-panel" id="panel-nails">
+      <div class="svc-panel-header">
+        <div class="sph-num">07</div>
+        <div class="sph-text">
+          <h2>Nail Services</h2>
+          <p>The finishing detail that completes every look. Spa manicures to long-lasting gel — care and precision, always.</p>
+        </div>
+      </div>
+      <div class="svc-items">
+        <div class="svc-item"><span class="si-name">Spa Manicure</span><span class="si-desc">Cuticle care, exfoliation &amp; polish</span><span class="si-price">$25</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item featured-item"><span class="si-name">Gelish Manicure ✦</span><span class="si-desc">Long-lasting, chip-free gel color</span><span class="si-price">$35</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Gel Polish</span><span class="si-desc">Glossy, durable gel color</span><span class="si-price">$25</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Gelish Removal</span><span class="si-desc">Safe, damage-free removal</span><span class="si-price">$10</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Removal + Mani</span><span class="si-desc">Remove &amp; refresh with full manicure</span><span class="si-price">$45</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item featured-item"><span class="si-name">Spa Pedicure ✦</span><span class="si-desc">Soak, scrub, massage &amp; polish</span><span class="si-price">$45</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Polish Change — Hands</span><span class="si-desc">Fresh color, quick refresh</span><span class="si-price">$8</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Polish Change — Feet</span><span class="si-desc"></span><span class="si-price">$15</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Paraffin Hot Mitt</span><span class="si-desc">Deep moisture treatment for hands</span><span class="si-price">+$10</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Add</a></div>
+      </div>
+    </div>
+
+    <!-- WAXING -->
+    <div class="svc-panel" id="panel-waxing">
+      <div class="svc-panel-header">
+        <div class="sph-num">08</div>
+        <div class="sph-text">
+          <h2>Waxing</h2>
+          <p>Smooth, clean, confident. Face to full body — delivered with discretion and expertise.</p>
+        </div>
+      </div>
+      <div class="two-col-svc">
+        <div>
+          <div class="col-label">Face</div>
+          <div class="svc-items">
+            <div class="svc-item compact"><span class="si-name">Eyebrows</span><span class="si-price">$16</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+            <div class="svc-item compact"><span class="si-name">Lip</span><span class="si-price">$10</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+            <div class="svc-item compact"><span class="si-name">Chin</span><span class="si-price">$12</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+            <div class="svc-item compact"><span class="si-name">Cheeks</span><span class="si-price">$14</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+            <div class="svc-item compact"><span class="si-name">Full Face</span><span class="si-price">$30</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+          </div>
+        </div>
+        <div>
+          <div class="col-label">Body</div>
+          <div class="svc-items">
+            <div class="svc-item compact"><span class="si-name">Underarms</span><span class="si-price">From $20</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+            <div class="svc-item compact"><span class="si-name">Half Arms</span><span class="si-price">From $25</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+            <div class="svc-item compact"><span class="si-name">Full Arms</span><span class="si-price">From $35</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+            <div class="svc-item compact"><span class="si-name">Half Legs</span><span class="si-price">From $40</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+            <div class="svc-item compact"><span class="si-name">Full Legs</span><span class="si-price">From $65</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+            <div class="svc-item compact"><span class="si-name">Bikini</span><span class="si-price">$30</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+            <div class="svc-item compact"><span class="si-name">Brazilian</span><span class="si-price">$50</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+            <div class="svc-item compact"><span class="si-name">Playboy Brazilian</span><span class="si-price">$55</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+            <div class="svc-item compact"><span class="si-name">Back / Chest</span><span class="si-price">From $55</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BRIDAL -->
+    <div class="svc-panel" id="panel-bridal">
+      <div class="svc-panel-header">
+        <div class="sph-num">09</div>
+        <div class="sph-text">
+          <h2>Bridal &amp; Events</h2>
+          <p>Led by Master Stylist Jennifer. Timeless looks that photograph beautifully and last through every dance.</p>
+        </div>
+      </div>
+      <div class="svc-items">
+        <div class="svc-item"><span class="si-name">Special Occasion Style</span><span class="si-desc">Galas, proms, events — extraordinary nights</span><span class="si-price">From $65</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item featured-item"><span class="si-name">Bridal Styling ✦</span><span class="si-desc">Full bridal service — consult, trial &amp; day-of perfection</span><span class="si-price">From $85</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Bridal Trial Run</span><span class="si-desc">Lock in your look before the big day</span><span class="si-price">$60/hr</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item"><span class="si-name">Bridal Makeup</span><span class="si-desc">Jane Iredale clean cosmetics application</span><span class="si-price">$60</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+        <div class="svc-item featured-item"><span class="si-name">Airbrush Makeup ✦</span><span class="si-desc">Flawless, photograph-ready, lasts all night</span><span class="si-price">$70</span><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="si-btn">Book</a></div>
+      </div>
+      <div class="bridal-cta-block">
+        <h3>Planning a Wedding Party?</h3>
+        <p>We build custom packages for full bridal parties — hair, makeup, nails, lashes &amp; spa all in one experience.</p>
+        <a href="tel:7165660007" class="btn-primary magnetic" data-magnetic><span class="btn-label">Call to Plan — (716) 566-0007</span><span class="btn-arrow">→</span></a>
+      </div>
+    </div>
+
+  </div><!-- end svc-content-wrap -->
+</main>
+
+<!-- ══════════════════════════════════════════════════ -->
+<!--  PAGE: ABOUT                                      -->
+<!-- ══════════════════════════════════════════════════ -->
+<main id="page-about" class="page">
+  <section class="inner-hero">
+    <div class="ih-bg" aria-hidden="true"></div>
+    <div class="ih-content">
+      <div class="eyebrow-label center" data-sr>/ Our Story</div>
+      <h1 class="inner-h1" data-sr>
+        <span class="ih1-line"><span class="ih1-inner">Where Beauty</span></span>
+        <span class="ih1-line"><span class="ih1-inner">Meets <em>Integrity.</em></span></span>
+      </h1>
+    </div>
+  </section>
+
+  <section class="about-story-section">
+    <div class="as-grid">
+      <div class="as-visual" data-sr>
+        <div class="as-ph">
+          <div class="as-ph-inner"><span>✦</span><p>Salon Photography</p></div>
+        </div>
+        <div class="as-year-badge">Est. 2012</div>
+        <div class="as-bg-text" aria-hidden="true">LUSSO</div>
+      </div>
+      <div class="as-text" data-sr>
+        <div class="eyebrow-label">/ Born in Cheektowaga</div>
+        <h2 class="section-h2"><span class="sh2-line">Built on</span><span class="sh2-line"><em>conviction.</em></span></h2>
+        <p>Di Lusso Salon &amp; Spa opened its doors in 2012 with one unwavering belief: that Western New York deserved a beauty experience that didn't ask clients to choose between luxury and safety.</p>
+        <p>Our founder, Maria, had spent a decade in the industry — first as a stylist, then as a student of the philosophy that would define Di Lusso. She built this salon to be the opposite of everything she'd seen: organic products, specialist-level skill, and genuine love for the women who sit in these chairs.</p>
+        <p>Thirteen years later, that commitment hasn't wavered. If anything, it's deepened — including exclusive certifications found nowhere else in New York State.</p>
+        <p><strong>Come as you are. Leave as the most beautiful version of yourself.</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="values-section">
+    <div class="vs-header" data-sr>
+      <div class="eyebrow-label center">/ Values</div>
+      <h2 class="section-h2 center"><span class="sh2-line">What we</span><span class="sh2-line"><em>stand for.</em></span></h2>
+    </div>
+    <div class="values-grid">
+      <div class="value-card" data-sr data-tilt>
+        <div class="vc-icon">🌿</div>
+        <h3>Clean Beauty First</h3>
+        <p>We will never use a product we wouldn't use on ourselves. Organic isn't a trend — it's a non-negotiable.</p>
+      </div>
+      <div class="value-card" data-sr data-tilt>
+        <div class="vc-icon">✦</div>
+        <h3>Intentional Service</h3>
+        <p>Every appointment is a conversation, a collaboration, and a commitment to getting it exactly right for you.</p>
+      </div>
+      <div class="value-card" data-sr data-tilt>
+        <div class="vc-icon">🏆</div>
+        <h3>Expertise That Shows</h3>
+        <p>Educated, certified, continuously trained. We invest in our people because you deserve the very best.</p>
+      </div>
+      <div class="value-card" data-sr data-tilt>
+        <div class="vc-icon">❤</div>
+        <h3>Community Over Everything</h3>
+        <p>Di Lusso was built by and for the women of Western New York. We show up every single day.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="team-section">
+    <div class="ts-header" data-sr>
+      <div class="eyebrow-label">/ The Team</div>
+      <h2 class="section-h2"><span class="sh2-line">The hands behind</span><span class="sh2-line">your best <em>hair day.</em></span></h2>
+    </div>
+    <div class="team-grid">
+      <div class="team-card" data-sr data-tilt>
+        <div class="tc-ph"><span>M</span></div>
+        <div class="tc-body">
+          <div class="tc-role">Owner &amp; Master Stylist</div>
+          <div class="tc-name">Maria</div>
+          <p>In the industry since 2002. Opened Di Lusso in 2012. Specializes in custom color, precision cuts, and the honest consultation that makes clients feel genuinely heard.</p>
+          <a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="tc-book">Book with Maria →</a>
+        </div>
+      </div>
+      <div class="team-card" data-sr data-tilt>
+        <div class="tc-ph"><span>J</span></div>
+        <div class="tc-body">
+          <div class="tc-role">Master Stylist · Bridal Specialist</div>
+          <div class="tc-name">Jennifer</div>
+          <p>Perfecting her craft since 2011. WNY's most sought-after bridal stylist. Her signature: an uncanny ability to turn your inspiration board into something even better than you imagined.</p>
+          <a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="tc-book">Book with Jennifer →</a>
+        </div>
+      </div>
+      <div class="team-card" data-sr data-tilt>
+        <div class="tc-ph"><span>B</span></div>
+        <div class="tc-body">
+          <div class="tc-role">Master Stylist · Cutting Specialist</div>
+          <div class="tc-name">Brandon</div>
+          <p>Working with hair since 2002. Master of razor cutting and short cut techniques — creates shapes that grow out beautifully and look intentional at every stage.</p>
+          <a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="tc-book">Book with Brandon →</a>
+        </div>
+      </div>
+      <div class="team-card" data-sr data-tilt>
+        <div class="tc-ph"><span>M</span></div>
+        <div class="tc-body">
+          <div class="tc-role">Licensed Esthetician</div>
+          <div class="tc-name">Madison Peterson</div>
+          <p>Di Lusso's resident skincare expert. Eminence Organic Skin Care specialist. Makes clients feel completely comfortable and delivers results that speak for themselves.</p>
+          <a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="tc-book">Book with Madison →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ══════════════════════════════════════════════════ -->
+<!--  PAGE: GALLERY                                    -->
+<!-- ══════════════════════════════════════════════════ -->
+<main id="page-gallery" class="page">
+  <section class="inner-hero">
+    <div class="ih-bg" aria-hidden="true"></div>
+    <div class="ih-content">
+      <div class="eyebrow-label center" data-sr>/ Our Work</div>
+      <h1 class="inner-h1" data-sr>
+        <span class="ih1-line"><span class="ih1-inner">The Work</span></span>
+        <span class="ih1-line"><span class="ih1-inner"><em>Speaks.</em></span></span>
+      </h1>
+      <p class="inner-sub" data-sr>Real clients. Real results. Zero filters on our standards.</p>
+    </div>
+  </section>
+  <section class="gallery-page-section">
+    <div class="gal-filters" data-sr>
+      <button class="gf-btn active" onclick="filterGal('all',this)">All</button>
+      <button class="gf-btn" onclick="filterGal('color',this)">Color</button>
+      <button class="gf-btn" onclick="filterGal('cuts',this)">Cuts</button>
+      <button class="gf-btn" onclick="filterGal('extensions',this)">Extensions</button>
+      <button class="gf-btn" onclick="filterGal('bridal',this)">Bridal</button>
+      <button class="gf-btn" onclick="filterGal('spa',this)">Spa</button>
+      <button class="gf-btn" onclick="filterGal('lashes',this)">Lashes</button>
+    </div>
+    <div class="gal-masonry" id="galGrid">
+      <div class="gal-item" data-cat="color" data-sr style="--h:360px"><div class="gal-ph"><div class="gal-hover"><span>Full Balayage</span><em>Maria</em><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank">Book This Look</a></div></div></div>
+      <div class="gal-item" data-cat="cuts" data-sr style="--h:280px"><div class="gal-ph"><div class="gal-hover"><span>Precision Cut</span><em>Brandon</em><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank">Book This Look</a></div></div></div>
+      <div class="gal-item" data-cat="bridal" data-sr style="--h:440px"><div class="gal-ph"><div class="gal-hover"><span>Bridal Up-Do</span><em>Jennifer</em><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank">Book This Look</a></div></div></div>
+      <div class="gal-item" data-cat="color" data-sr style="--h:300px"><div class="gal-ph"><div class="gal-hover"><span>Full Highlights</span><em>Maria</em><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank">Book This Look</a></div></div></div>
+      <div class="gal-item" data-cat="extensions" data-sr style="--h:400px"><div class="gal-ph"><div class="gal-hover"><span>Hand-Tied Extensions</span><em>Maria</em><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank">Book This Look</a></div></div></div>
+      <div class="gal-item" data-cat="lashes" data-sr style="--h:260px"><div class="gal-ph"><div class="gal-hover"><span>Full Lash Set</span><em>Di Lusso</em><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank">Book This Look</a></div></div></div>
+      <div class="gal-item" data-cat="spa" data-sr style="--h:340px"><div class="gal-ph"><div class="gal-hover"><span>European Facial</span><em>Madison</em><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank">Book This Look</a></div></div></div>
+      <div class="gal-item" data-cat="cuts" data-sr style="--h:290px"><div class="gal-ph"><div class="gal-hover"><span>Razor Cut + Style</span><em>Brandon</em><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank">Book This Look</a></div></div></div>
+      <div class="gal-item" data-cat="color" data-sr style="--h:380px"><div class="gal-ph"><div class="gal-hover"><span>Root Retouch + Gloss</span><em>Maria</em><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank">Book This Look</a></div></div></div>
+      <div class="gal-item" data-cat="bridal" data-sr style="--h:420px"><div class="gal-ph"><div class="gal-hover"><span>Bridal Waves</span><em>Jennifer</em><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank">Book This Look</a></div></div></div>
+      <div class="gal-item" data-cat="extensions" data-sr style="--h:310px"><div class="gal-ph"><div class="gal-hover"><span>Keratin Extensions</span><em>Maria</em><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank">Book This Look</a></div></div></div>
+      <div class="gal-item" data-cat="lashes" data-sr style="--h:270px"><div class="gal-ph"><div class="gal-hover"><span>Classic Lash Set</span><em>Di Lusso</em><a href="https://go.booker.com/location/dilusso/service-menu" target="_blank">Book This Look</a></div></div></div>
+    </div>
+  </section>
+</main>
+
+<!-- ══════════════════════════════════════════════════ -->
+<!--  PAGE: REVIEWS                                    -->
+<!-- ══════════════════════════════════════════════════ -->
+<main id="page-reviews" class="page">
+  <section class="inner-hero">
+    <div class="ih-bg" aria-hidden="true"></div>
+    <div class="ih-content">
+      <div class="eyebrow-label center" data-sr>/ Client Reviews</div>
+      <h1 class="inner-h1" data-sr>
+        <span class="ih1-line"><span class="ih1-inner">4.6 Stars.</span></span>
+        <span class="ih1-line"><span class="ih1-inner">165+ <em>Voices.</em></span></span>
+      </h1>
+      <p class="inner-sub" data-sr>One consistent story — Di Lusso changes how you see yourself.</p>
+    </div>
+  </section>
+  <section class="reviews-page-section">
+    <div class="rp-overview" data-sr>
+      <div class="rpo-big">4.6</div>
+      <div class="rpo-stars">★★★★★</div>
+      <div class="rpo-count">165+ Google Reviews</div>
+      <div class="rpo-bars">
+        <div class="rpb-row"><span>5★</span><div class="rpb-t"><div class="rpb-f" style="width:74%"></div></div><span>74%</span></div>
+        <div class="rpb-row"><span>4★</span><div class="rpb-t"><div class="rpb-f" style="width:18%"></div></div><span>18%</span></div>
+        <div class="rpb-row"><span>3★</span><div class="rpb-t"><div class="rpb-f" style="width:5%"></div></div><span>5%</span></div>
+        <div class="rpb-row"><span>2★</span><div class="rpb-t"><div class="rpb-f" style="width:2%"></div></div><span>2%</span></div>
+        <div class="rpb-row"><span>1★</span><div class="rpb-t"><div class="rpb-f" style="width:1%"></div></div><span>1%</span></div>
+      </div>
+      <a href="https://www.google.com/maps/place/Di+Lusso+Salon+and+Spa" target="_blank" class="btn-primary magnetic" data-magnetic><span class="btn-label">Read All Google Reviews</span><span class="btn-arrow">↗</span></a>
+    </div>
+    <div class="reviews-masonry">
+      <div class="rev-card" data-sr data-tilt><div class="rc-stars">★★★★★</div><p>"The seats were super comfy, my haircut was on point, and Maria — who owns the salon — was incredibly personable. You can just feel the warmth when you walk in the door."</p><div class="rc-meta">Google Review · Women's Haircut</div></div>
+      <div class="rev-card" data-sr data-tilt><div class="rc-stars">★★★★★</div><p>"I've never been disappointed with any stylist at Di Lusso. Every single visit leaves me feeling like the best version of myself. Great vibe, incredible service. This place is the real deal."</p><div class="rc-meta">Google Review · Color &amp; Highlights</div></div>
+      <div class="rev-card" data-sr data-tilt><div class="rc-stars">★★★★★</div><p>"Madison gave me the most relaxing facial I've ever experienced. From the moment I walked in, I felt completely comfortable. The Eminence products are incredible — my skin glowed for days."</p><div class="rc-meta">Google Review · European Facial</div></div>
+      <div class="rev-card" data-sr data-tilt><div class="rc-stars">★★★★★</div><p>"Jennifer did my bridal hair and I genuinely cannot say enough incredible things. She listened, she executed, and she made me feel absolutely beautiful on the most important day of my life."</p><div class="rc-meta">Google Review · Bridal Styling</div></div>
+      <div class="rev-card" data-sr data-tilt><div class="rc-stars">★★★★★</div><p>"Love this salon. I've been coming here for years and I've never had a bad experience. The organic products make such a difference — my hair actually feels healthier every time I leave."</p><div class="rc-meta">Google Review · Full Color</div></div>
+      <div class="rev-card" data-sr data-tilt><div class="rc-stars">★★★★★</div><p>"Brandon did my haircut and I've never had a cut that fit my face shape this perfectly. He took his time, explained every decision, and gave me the most precise cut of my life."</p><div class="rc-meta">Google Review · Precision Cut</div></div>
+    </div>
+    <div class="rp-cta" data-sr>
+      <h3>Love your experience at Di Lusso?</h3>
+      <p>Tell the world — your review helps other women in Western New York discover the experience they deserve.</p>
+      <div class="rp-cta-btns">
+        <a href="https://www.google.com/maps/place/Di+Lusso+Salon+and+Spa" target="_blank" class="btn-primary magnetic" data-magnetic><span class="btn-label">Leave a Google Review</span><span class="btn-arrow">↗</span></a>
+        <a href="https://www.yelp.com/biz/di-lusso-salon-and-spa-cheektowaga" target="_blank" class="btn-outline-dark">Review on Yelp ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ══════════════════════════════════════════════════ -->
+<!--  PAGE: CONTACT                                    -->
+<!-- ══════════════════════════════════════════════════ -->
+<main id="page-contact" class="page">
+  <section class="inner-hero">
+    <div class="ih-bg" aria-hidden="true"></div>
+    <div class="ih-content">
+      <div class="eyebrow-label center" data-sr>/ Book &amp; Contact</div>
+      <h1 class="inner-h1" data-sr>
+        <span class="ih1-line"><span class="ih1-inner">Let's Make Your</span></span>
+        <span class="ih1-line"><span class="ih1-inner"><em>Appointment.</em></span></span>
+      </h1>
+    </div>
+  </section>
+
+  <section class="contact-section">
+    <div class="contact-grid">
+      <!-- Booking Options -->
+      <div class="contact-left">
+        <div class="eyebrow-label" data-sr>/ How to Book</div>
+        <div class="book-options">
+          <a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="book-opt" data-sr>
+            <span class="bo-num">01</span>
+            <div class="bo-content">
+              <h3>Book Online</h3>
+              <p>The fastest way to secure your spot — choose your service, stylist &amp; time in under 2 minutes.</p>
+              <span class="bo-cta">Book Now →</span>
+            </div>
+          </a>
+          <a href="tel:7165660007" class="book-opt" data-sr>
+            <span class="bo-num">02</span>
+            <div class="bo-content">
+              <h3>Call Us</h3>
+              <p>Our team is ready to help you choose the right service and get you booked.</p>
+              <span class="bo-cta">(716) 566-0007</span>
+            </div>
+          </a>
+          <a href="sms:7165660007" class="book-opt" data-sr>
+            <span class="bo-num">03</span>
+            <div class="bo-content">
+              <h3>Text Us</h3>
+              <p>Quick question or checking availability? Text us and we'll get back to you fast.</p>
+              <span class="bo-cta">Text (716) 566-0007</span>
+            </div>
+          </a>
+        </div>
+        <div class="contact-info" data-sr>
+          <div class="ci-item">📍 3735 Union Rd #700, Cheektowaga, NY 14225<br><span>Union Consumer Square — free parking</span></div>
+          <div class="ci-item">📞 <a href="tel:7165660007">(716) 566-0007</a></div>
+          <div class="ci-item">✉ <a href="mailto:dilussosalonandspa@gmail.com">dilussosalonandspa@gmail.com</a></div>
+          <div class="ci-hours">
+            <div class="eyebrow-label small">Hours</div>
+            <div class="hours-list">
+              <span>Tue – Thu</span><span>10 AM – 7 PM</span>
+              <span>Friday</span><span>9 AM – 7 PM</span>
+              <span>Saturday</span><span>8 AM – 4 PM</span>
+              <span>Sun &amp; Mon</span><span class="closed">Closed</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Form + Map -->
+      <div class="contact-right">
+        <div class="contact-map" data-sr>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2927.6!2d-78.7584!3d42.8873!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89d37a0a0a0a0a0a%3A0x0!2sDi+Lusso+Salon+%26+Spa!5e0!3m2!1sen!2sus!4v1620000000000!5m2!1sen!2sus" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" title="Di Lusso Map"></iframe>
+        </div>
+        <form class="contact-form" onsubmit="submitForm(event)" data-sr>
+          <div class="cf-row">
+            <div class="cf-group"><label>Name *</label><input type="text" placeholder="Your full name" required /></div>
+            <div class="cf-group"><label>Email *</label><input type="email" placeholder="you@email.com" required /></div>
+          </div>
+          <div class="cf-row">
+            <div class="cf-group"><label>Phone</label><input type="tel" placeholder="(716) 000-0000" /></div>
+            <div class="cf-group">
+              <label>Service</label>
+              <select>
+                <option value="">Select service</option>
+                <option>Hair Services</option><option>Color &amp; Highlights</option>
+                <option>Extensions</option><option>Spa &amp; Massage</option>
+                <option>Facials</option><option>Lashes &amp; Makeup</option>
+                <option>Nails</option><option>Waxing</option>
+                <option>Bridal Package</option><option>Chemo Girl Consultation</option>
+              </select>
+            </div>
+          </div>
+          <div class="cf-group"><label>Message</label><textarea rows="4" placeholder="Tell us your hair goals, questions, or anything else..."></textarea></div>
+          <button type="submit" class="btn-primary magnetic full-w" data-magnetic><span class="btn-label">Send Message</span><span class="btn-arrow">→</span></button>
+          <div class="cf-success" id="cfSuccess">✓ Message sent! We'll be in touch within 24 hours.</div>
+        </form>
+      </div>
+    </div>
+
+    <!-- FAQ -->
+    <div class="faq-section">
+      <div class="faq-header" data-sr>
+        <div class="eyebrow-label">/ FAQ</div>
+        <h2 class="section-h2"><span class="sh2-line">Common</span><span class="sh2-line"><em>questions.</em></span></h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item" data-sr>
+          <button class="faq-q" onclick="toggleFAQ(this)"><span>Do you require a consultation before booking extensions?</span><span class="faq-ico">+</span></button>
+          <div class="faq-a"><p>Yes — all extension services require a complimentary consultation prior to installation. This ensures the right method, length, and color match. Call (716) 566-0007 or book a consultation online.</p></div>
+        </div>
+        <div class="faq-item" data-sr>
+          <button class="faq-q" onclick="toggleFAQ(this)"><span>What is the Chemo Girl Extension method?</span><span class="faq-ico">+</span></button>
+          <div class="faq-a"><p>A precision micro-bond technique designed for clients experiencing early hair regrowth — including those recovering from chemotherapy or alopecia. Di Lusso is the first and only salon in New York State certified to offer this service.</p></div>
+        </div>
+        <div class="faq-item" data-sr>
+          <button class="faq-q" onclick="toggleFAQ(this)"><span>What organic products do you use?</span><span class="faq-ico">+</span></button>
+          <div class="faq-a"><p>We exclusively use Organic Color Systems (hair color), Surface by Goldwell (hair care), Eminence Organic Skin Care (facials), and Jane Iredale (makeup). Organic, intentional, every single service.</p></div>
+        </div>
+        <div class="faq-item" data-sr>
+          <button class="faq-q" onclick="toggleFAQ(this)"><span>Do you offer bridal packages?</span><span class="faq-ico">+</span></button>
+          <div class="faq-a"><p>Yes — we build custom bridal packages for full bridal parties including hair, makeup, nails, lashes, and spa. Call us to schedule a bridal consultation.</p></div>
+        </div>
+        <div class="faq-item" data-sr>
+          <button class="faq-q" onclick="toggleFAQ(this)"><span>What is your cancellation policy?</span><span class="faq-ico">+</span></button>
+          <div class="faq-a"><p>We ask for 24 hours notice. Late cancellations or no-shows may be subject to a fee. Life happens — just give us a call.</p></div>
+        </div>
+        <div class="faq-item" data-sr>
+          <button class="faq-q" onclick="toggleFAQ(this)"><span>Do you accept walk-ins?</span><span class="faq-ico">+</span></button>
+          <div class="faq-a"><p>We recommend booking in advance — our stylists fill up quickly. Call ahead to check current availability: (716) 566-0007.</p></div>
+        </div>
+        <div class="faq-item" data-sr>
+          <button class="faq-q" onclick="toggleFAQ(this)"><span>Do you sell gift certificates?</span><span class="faq-ico">+</span></button>
+          <div class="faq-a"><p>Yes! Di Lusso gift certificates are the perfect gift for any occasion. Call (716) 566-0007 or stop by the salon.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ══ FOOTER ═════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="ft-brand">
+      <div class="ft-logo">Di Lusso<span>SALON &amp; SPA</span></div>
+      <p>Buffalo's Luxury Organic Beauty Destination</p>
+      <div class="ft-social">
+        <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram">IG</a>
+        <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook">FB</a>
+        <a href="https://www.google.com/maps/place/Di+Lusso+Salon+and+Spa" target="_blank" aria-label="Google">G★</a>
+      </div>
+    </div>
+    <div class="ft-nav">
+      <h4>Navigate</h4>
+      <button onclick="goTo('home')">Home</button>
+      <button onclick="goTo('services')">Services</button>
+      <button onclick="goTo('about')">About</button>
+      <button onclick="goTo('gallery')">Gallery</button>
+      <button onclick="goTo('reviews')">Reviews</button>
+      <button onclick="goTo('contact')">Contact</button>
+    </div>
+    <div class="ft-nav">
+      <h4>Services</h4>
+      <button onclick="goTo('services')">Hair &amp; Color</button>
+      <button onclick="goTo('services')">Extensions</button>
+      <button onclick="goTo('services')">Spa &amp; Massage</button>
+      <button onclick="goTo('services')">Facials</button>
+      <button onclick="goTo('services')">Bridal</button>
+      <button onclick="goTo('services')">Nails &amp; Waxing</button>
+    </div>
+    <div class="ft-contact">
+      <h4>Visit</h4>
+      <address>
+        3735 Union Rd #700<br>
+        Cheektowaga, NY 14225<br>
+        <a href="tel:7165660007">(716) 566-0007</a><br>
+        <a href="mailto:dilussosalonandspa@gmail.com">dilussosalonandspa@gmail.com</a>
+      </address>
+      <div class="ft-hours">
+        Tue–Thu: 10 AM–7 PM<br>
+        Fri: 9 AM–7 PM · Sat: 8 AM–4 PM<br>
+        Sun &amp; Mon: Closed
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 Di Lusso Salon &amp; Spa. All Rights Reserved.</span>
+    <span>Serving Cheektowaga · Buffalo · Amherst · Tonawanda · WNY</span>
+  </div>
+</footer>
+
+<!-- ══ MOBILE BAR ══════════════════════════════════════ -->
+<div class="mob-bar">
+  <a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="mb-btn">📅 Book</a>
+  <a href="tel:7165660007" class="mb-btn">📞 Call</a>
+  <a href="sms:7165660007" class="mb-btn">💬 Text</a>
+</div>
+
+<!-- ══ DESKTOP FLOATING BTN ══════════════════════════ -->
+<a href="https://go.booker.com/location/dilusso/service-menu" target="_blank" class="float-book" id="floatBook">
+  <span>BOOK</span>
+  <span class="fb-star">✦</span>
+</a>
+
+<script src="main.js"></script>
+</body>
+</html>
